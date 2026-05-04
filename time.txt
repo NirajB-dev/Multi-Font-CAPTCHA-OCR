@@ -1,0 +1,9 @@
+train windows gpu 181m53.029s
+classify windows 3m23.903s
+generate windows 6m54.437s (train) 0m44.147s (val)
+
+numpy windows
+train
+Generating took: 44.527180194854736s
+val
+Generating took: 4.532686948776245s

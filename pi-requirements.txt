@@ -1,0 +1,5 @@
+numpy
+requests
+captcha
+opencv-python
+tflite_runtime
